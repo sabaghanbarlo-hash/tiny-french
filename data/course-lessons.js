@@ -8,11 +8,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 6,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fc-01-greetings-through-the-day.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fc-01-greetings-through-the-day.thumbnail.png",
-   "vtt": "assets/video/fc-01-greetings-through-the-day.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-01-greetings-through-the-day.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-01-greetings-through-the-day.thumbnail.png",
+   "vtt": "assets/video/cs-fc-01-greetings-through-the-day.vtt",
    "uploaded": "2026-10-29",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "note": "Animated story lesson video (16:9): the dialogue is acted out with actions, followed by vocabulary, grammar and a quiz. French and English subtitles."
   },
   "instagram": "",
   "art": {
@@ -260,11 +260,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fc-02-introducing-yourself.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fc-02-introducing-yourself.thumbnail.png",
-   "vtt": "assets/video/fc-02-introducing-yourself.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-02-introducing-yourself.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-02-introducing-yourself.thumbnail.png",
+   "vtt": "assets/video/cs-fc-02-introducing-yourself.vtt",
    "uploaded": "2026-10-29",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "note": "Animated story lesson video (16:9): the dialogue is acted out with actions, followed by vocabulary, grammar and a quiz. French and English subtitles."
   },
   "instagram": "",
   "art": {
