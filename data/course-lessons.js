@@ -3880,9 +3880,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-001.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-001.thumbnail.png",
-   "vtt": "assets/video/t1-001.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-001.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-001.thumbnail.png",
+   "vtt": "assets/video/cs-t1-001.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -4521,9 +4521,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-002.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-002.thumbnail.png",
-   "vtt": "assets/video/t1-002.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-002.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-002.thumbnail.png",
+   "vtt": "assets/video/cs-t1-002.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -5230,9 +5230,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-003.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-003.thumbnail.png",
-   "vtt": "assets/video/t1-003.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-003.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-003.thumbnail.png",
+   "vtt": "assets/video/cs-t1-003.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -5811,9 +5811,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-004.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-004.thumbnail.png",
-   "vtt": "assets/video/t1-004.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-004.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-004.thumbnail.png",
+   "vtt": "assets/video/cs-t1-004.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -6519,9 +6519,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-005.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-005.thumbnail.png",
-   "vtt": "assets/video/t1-005.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-005.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-005.thumbnail.png",
+   "vtt": "assets/video/cs-t1-005.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -7159,9 +7159,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-006.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-006.thumbnail.png",
-   "vtt": "assets/video/t1-006.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-006.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-006.thumbnail.png",
+   "vtt": "assets/video/cs-t1-006.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -7855,9 +7855,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-007.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-007.thumbnail.png",
-   "vtt": "assets/video/t1-007.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-007.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-007.thumbnail.png",
+   "vtt": "assets/video/cs-t1-007.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -8563,9 +8563,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-008.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-008.thumbnail.png",
-   "vtt": "assets/video/t1-008.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-008.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-008.thumbnail.png",
+   "vtt": "assets/video/cs-t1-008.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -9235,9 +9235,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-009.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-009.thumbnail.png",
-   "vtt": "assets/video/t1-009.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-009.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-009.thumbnail.png",
+   "vtt": "assets/video/cs-t1-009.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
@@ -9769,9 +9769,9 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-010.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/t1-010.thumbnail.png",
-   "vtt": "assets/video/t1-010.vtt",
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-010.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-010.thumbnail.png",
+   "vtt": "assets/video/cs-t1-010.vtt",
    "uploaded": "2026-11-08",
    "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
   },
