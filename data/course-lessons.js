@@ -1879,11 +1879,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-01-the-verb-etre.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-01-the-verb-etre.thumbnail.png",
-   "vtt": "assets/video/fg-01-the-verb-etre.vtt",
-   "uploaded": "2026-11-06",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-01-the-verb-etre-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-01-the-verb-etre-v2.thumbnail.png",
+   "vtt": "assets/video/fg-01-the-verb-etre-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette: the rules explained in English, a real conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -2031,21 +2031,21 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Être in the present",
-    "body": "Être is the most important verb in French. The six forms are: je suis, tu es, il / elle / on est, nous sommes, vous êtes, ils / elles sont. Say them aloud until they feel automatic; you will use them every day.",
+    "body": "Être means “to be”. It changes completely with the person, so learn each pair as one block: je suis, tu es, il / elle / on est, nous sommes, vous êtes, ils / elles sont. The last letter is normally silent, so es and est sound the same. In everyday speech, on often replaces nous for “we” and takes the same form as il.",
     "examples": [
      {
       "fr": "Je suis français.",
       "en": "I am French."
      },
      {
-      "fr": "Nous sommes amis.",
+      "fr": "On est amis.",
       "en": "We are friends."
      }
     ]
    },
    {
     "title": "Tu or vous?",
-    "body": "Use tu with friends, family and children. Use vous with one person you do not know well, or with several people. The verb changes with it: tu es, but vous êtes.",
+    "body": "Both mean “you”. Use tu for one person you are close to, or a child. Use vous for one person you do not know well, and for any group. If you are not sure, start with vous. The verb changes with it: tu es, but vous êtes.",
     "examples": [
      {
       "fr": "Tu es mon ami.",
@@ -2059,11 +2059,11 @@ export const courseLessons = [
    },
    {
     "title": "C'est or il est?",
-    "body": "Use c'est + a noun with an article to identify someone or something: C'est un café. Use il est / elle est + an adjective or a job with no article: Elle est étudiante. Il est grand.",
+    "body": "Look at what comes next. A noun with a little word before it (un, une, le, la, mon…), or a name, takes c'est: C'est un café. C'est mon ami. An adjective, or a job or nationality with no article, takes il est / elle est: Il est grand. Elle est étudiante. To react to a situation, use c'est + adjective: C'est super !",
     "examples": [
      {
-      "fr": "C'est Léa.",
-      "en": "That is Léa."
+      "fr": "C'est mon ami.",
+      "en": "He is my friend."
      },
      {
       "fr": "Elle est étudiante.",
@@ -2140,11 +2140,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-02-the-verb-avoir.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-02-the-verb-avoir.thumbnail.png",
-   "vtt": "assets/video/fg-02-the-verb-avoir.vtt",
-   "uploaded": "2026-11-06",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-02-the-verb-avoir-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-02-the-verb-avoir-v2.thumbnail.png",
+   "vtt": "assets/video/fg-02-the-verb-avoir-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette: the rules explained in English, a real conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -2297,7 +2297,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Avoir in the present",
-    "body": "The six forms are: j'ai, tu as, il / elle / on a, nous avons, vous avez, ils / elles ont. Je becomes j' before a vowel. Liaison links nous avons (noo-za-VOHN), vous avez (voo-za-VAY) and ils ont (eel-ZOHN).",
+    "body": "Avoir means “to have”: j'ai, tu as, il / elle / on a, nous avons, vous avez, ils / elles ont. Je becomes j' before a vowel. In the plural a silent s is heard as z and joins the verb: nous‿avons, vous‿avez, ils‿ont. That sound separates ils ont (they have, z) from ils sont (they are, s).",
     "examples": [
      {
       "fr": "J'ai un frère.",
@@ -2311,7 +2311,7 @@ export const courseLessons = [
    },
    {
     "title": "Age uses avoir",
-    "body": "French does not say “I am twenty”. It says “I have twenty years”: J'ai vingt ans. Never use être for age. To ask, say Quel âge as-tu ? or Tu as quel âge ?",
+    "body": "In French you “have” your age: J'ai vingt ans is literally “I have twenty years”. Do not use être, and do not drop ans. To ask: Tu as quel âge ? (casual), Quel âge as-tu ? or, politely, Quel âge avez-vous ?",
     "examples": [
      {
       "fr": "J'ai vingt-deux ans.",
@@ -2325,7 +2325,7 @@ export const courseLessons = [
    },
    {
     "title": "Feelings with avoir",
-    "body": "Several feelings use avoir + a noun where English uses “to be”: avoir faim (hungry), avoir soif (thirsty), avoir chaud (hot), avoir froid (cold), avoir sommeil (sleepy). Add très to say “very”.",
+    "body": "Where English says “I am hungry”, French says “I have hunger”: avoir faim (hungry), soif (thirsty), chaud (hot), froid (cold), sommeil (sleepy), peur (scared). Add très for “very”. For the weather, use faire instead: J'ai froid (I feel cold), but Il fait froid (it is cold out).",
     "examples": [
      {
       "fr": "J'ai très faim.",
