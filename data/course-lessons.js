@@ -2423,7 +2423,13 @@ export const courseLessons = [
    "emoji": "🥖"
   },
   "instagram": "",
-  "video": null,
+  "video": {
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-03-articles-and-gender-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-03-articles-and-gender-v2.thumbnail.png",
+   "vtt": "assets/video/fg-03-articles-and-gender-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette."
+  },
   "premium": true
  },
  {
@@ -2450,7 +2456,13 @@ export const courseLessons = [
    "emoji": "📚"
   },
   "instagram": "",
-  "video": null,
+  "video": {
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-04-regular-er-verbs-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-04-regular-er-verbs-v2.thumbnail.png",
+   "vtt": "assets/video/fg-04-regular-er-verbs-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette."
+  },
   "premium": true
  },
  {
@@ -2477,7 +2489,13 @@ export const courseLessons = [
    "emoji": "🙅"
   },
   "instagram": "",
-  "video": null,
+  "video": {
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-05-saying-no-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-05-saying-no-v2.thumbnail.png",
+   "vtt": "assets/video/fg-05-saying-no-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette."
+  },
   "premium": true
  },
  {
@@ -2504,7 +2522,13 @@ export const courseLessons = [
    "emoji": "❓"
   },
   "instagram": "",
-  "video": null,
+  "video": {
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-06-asking-questions-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-06-asking-questions-v2.thumbnail.png",
+   "vtt": "assets/video/fg-06-asking-questions-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette."
+  },
   "premium": true
  },
  {
@@ -2531,7 +2555,13 @@ export const courseLessons = [
    "emoji": "🏠"
   },
   "instagram": "",
-  "video": null,
+  "video": {
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-07-adjectives-and-agreement-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fg-07-adjectives-and-agreement-v2.thumbnail.png",
+   "vtt": "assets/video/fg-07-adjectives-and-agreement-v2.vtt",
+   "uploaded": "2026-12-28",
+   "note": "Animated grammar lesson with Marinette."
+  },
   "premium": true
  },
  {
