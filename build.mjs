@@ -320,7 +320,7 @@ function renderLesson(l, X) {
  <section class="block complete" aria-labelledby="c-h"><h2 id="c-h">Finished?</h2><p>Mark this lesson as complete to track your progress. It is saved in this browser only.</p><button type="button" class="btn big" data-complete aria-pressed="false">Mark lesson as complete</button><p class="small muted" role="status" data-complete-msg></p></section>
  ${share(l.title)}`;
   const cc = courses.find((x) => x.id === l.course);
-  const lockSlot = l.premium && cc ? `<div id="premium-slot" data-premium-lesson>${l.locked ? video : ""}${lockPanelHTML({ course: l.course, courseTitle: cc.title, price: money(cc), payUrl: SITE.premium.payUrl, site: "tiny-french", heading: "This lesson is part of the full course", intro: `The first ${cc.freeLessons ?? FREE} lessons of each course are free. Unlock ${cc.title} to watch this lesson, practise the quiz and keep going.` })}</div>` : "";
+  const lockSlot = l.premium && cc ? `<div id="premium-slot" data-premium-lesson>${lockPanelHTML({ course: l.course, courseTitle: cc.title, price: money(cc), payUrl: SITE.premium.payUrl, site: "tiny-french", heading: "This lesson is part of the full course", intro: `The first ${cc.freeLessons ?? FREE} lessons of each course are free. Unlock ${cc.title} to watch this lesson, practise the quiz and keep going.` })}</div>` : "";
   if (EXPORT && l.premium && l.dialogue) { fs.mkdirSync(EXPORT, { recursive: true }); fs.writeFileSync(path.join(EXPORT, `${l.course}__${l.id}.json`), JSON.stringify({ course: l.course, lesson: l.id, payload: { html: inner } })); }
   const body = `<article class="wrap lesson" ${l.locked ? `data-locked-lesson="${l.id}"` : `data-lesson="${l.id}"`}>
  ${breadcrumb(X.crumbs)}
