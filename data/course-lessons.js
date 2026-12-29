@@ -8,11 +8,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 6,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-01-greetings-through-the-day.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-01-greetings-through-the-day.thumbnail.png",
-   "vtt": "assets/video/cs-fc-01-greetings-through-the-day.vtt",
-   "uploaded": "2026-10-29",
-   "note": "Animated story lesson video (16:9): the dialogue is acted out with actions, followed by vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-01-greetings-through-the-day-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-01-greetings-through-the-day-v2.thumbnail.png",
+   "vtt": "assets/video/cs-fc-01-greetings-through-the-day-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -149,7 +149,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Bonjour, bonsoir or salut?",
-    "body": "Use bonjour from morning until evening, and bonsoir once it is evening. Salut is relaxed and works for both hello and goodbye, but only with friends and family. With a shopkeeper or someone older, choose bonjour and au revoir.",
+    "body": "Say bonjour from morning until evening, then bonsoir. Salut is relaxed, means both “hi” and “bye”, and is for friends and family only. With a shopkeeper or someone older, use bonjour and au revoir. Bonne nuit is different: you say it only when someone is going to bed.",
     "examples": [
      {
       "fr": "Bonjour, madame !",
@@ -163,7 +163,7 @@ export const courseLessons = [
    },
    {
     "title": "Ça va ? — asking and answering",
-    "body": "Ça va ? is the everyday way to ask how someone is. Answer with ça va, ça va bien or ça va très bien, then hand the question back with et toi ?",
+    "body": "The same two words ask and answer: Ça va ? (How are you?) Ça va. (Fine.) Say more with ça va bien or ça va très bien, then hand the question back with et toi ?",
     "examples": [
      {
       "fr": "Ça va ? — Ça va bien, merci.",
@@ -260,11 +260,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-02-introducing-yourself.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-02-introducing-yourself.thumbnail.png",
-   "vtt": "assets/video/cs-fc-02-introducing-yourself.vtt",
-   "uploaded": "2026-10-29",
-   "note": "Animated story lesson video (16:9): the dialogue is acted out with actions, followed by vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-02-introducing-yourself-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-fc-02-introducing-yourself-v2.thumbnail.png",
+   "vtt": "assets/video/cs-fc-02-introducing-yourself-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -418,7 +418,7 @@ export const courseLessons = [
    },
    {
     "title": "J'habite à… and je viens de…",
-    "body": "Use à with a city to say where you live, and de with a city to say where you come from. With a masculine country such as le Canada, de + le becomes du.",
+    "body": "Use à with a city to say where you live (J'habite à Lyon) and de with a city to say where you come from (Je viens de Paris). Countries have a gender: with a feminine one use de (Je viens de France); with a masculine one de + le becomes du (Je viens du Canada).",
     "examples": [
      {
       "fr": "J'habite à Lyon.",
