@@ -652,11 +652,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-01-accents-and-the-alphabet.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-01-accents-and-the-alphabet.thumbnail.png",
-   "vtt": "assets/video/fs-01-accents-and-the-alphabet.vtt",
-   "uploaded": "2026-10-29",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-01-accents-and-the-alphabet-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-01-accents-and-the-alphabet-v2.thumbnail.png",
+   "vtt": "assets/video/fs-01-accents-and-the-alphabet-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -884,11 +884,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-02-silent-letters-and-liaison.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-02-silent-letters-and-liaison.thumbnail.png",
-   "vtt": "assets/video/fs-02-silent-letters-and-liaison.vtt",
-   "uploaded": "2026-10-29",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-02-silent-letters-and-liaison-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/fs-02-silent-letters-and-liaison-v2.thumbnail.png",
+   "vtt": "assets/video/fs-02-silent-letters-and-liaison-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -1033,7 +1033,7 @@ export const courseLessons = [
    },
    {
     "title": "Liaison",
-    "body": "A silent final consonant can come back when the next word starts with a vowel sound. That link is called liaison. S and x sound like z (les amis), n stays n (un ami) and t stays t (petit ami).",
+    "body": "A silent final consonant can come back when the next word starts with a vowel sound. That link is called liaison: s and x sound like z (les amis), n stays n (un ami) and t stays t (petit ami). One trap: never link after et (and).",
     "examples": [
      {
       "fr": "les amis",
@@ -1243,11 +1243,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 7,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-01-days-and-today.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-01-days-and-today.thumbnail.png",
-   "vtt": "assets/video/ef-01-days-and-today.vtt",
-   "uploaded": "2026-10-29",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-01-days-and-today-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-01-days-and-today-v2.thumbnail.png",
+   "vtt": "assets/video/ef-01-days-and-today-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -1501,11 +1501,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 9,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-02-telling-the-time.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-02-telling-the-time.thumbnail.png",
-   "vtt": "assets/video/ef-02-telling-the-time.vtt",
-   "uploaded": "2026-10-29",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-02-telling-the-time-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ef-02-telling-the-time-v2.thumbnail.png",
+   "vtt": "assets/video/ef-02-telling-the-time-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -2541,11 +2541,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 9,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-01-my-morning-routine.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-01-my-morning-routine.thumbnail.png",
-   "vtt": "assets/video/rl-01-my-morning-routine.vtt",
-   "uploaded": "2026-11-06",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-01-my-morning-routine-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-01-my-morning-routine-v2.thumbnail.png",
+   "vtt": "assets/video/rl-01-my-morning-routine-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -2693,7 +2693,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Reflexive verbs",
-    "body": "A reflexive verb has an extra pronoun that points back to the subject: je me lève, tu te lèves, il / elle se lève, nous nous levons, vous vous levez, ils / elles se lèvent. Many daily routine verbs are reflexive in French: se lever, se laver, s'habiller, se coucher.",
+    "body": "A reflexive verb has an extra pronoun that points back to the subject: je me lève, tu te lèves, il / elle se lève, nous nous levons, vous vous levez, ils / elles se lèvent. Many routine verbs work this way: se lever, se laver, s'habiller, se coucher. In the negative, ne goes before that pronoun: Je ne me lève pas tôt.",
     "examples": [
      {
       "fr": "Je me lève à sept heures.",
@@ -2802,11 +2802,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 9,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-02-at-the-market.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-02-at-the-market.thumbnail.png",
-   "vtt": "assets/video/rl-02-at-the-market.vtt",
-   "uploaded": "2026-11-06",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-02-at-the-market-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/rl-02-at-the-market-v2.thumbnail.png",
+   "vtt": "assets/video/rl-02-at-the-market-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -3208,11 +3208,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-01-taking-a-taxi.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-01-taking-a-taxi.thumbnail.png",
-   "vtt": "assets/video/tf-01-taking-a-taxi.vtt",
-   "uploaded": "2026-11-06",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-01-taking-a-taxi-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-01-taking-a-taxi-v2.thumbnail.png",
+   "vtt": "assets/video/tf-01-taking-a-taxi-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -3479,11 +3479,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 9,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-02-shopping-for-clothes.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-02-shopping-for-clothes.thumbnail.png",
-   "vtt": "assets/video/tf-02-shopping-for-clothes.vtt",
-   "uploaded": "2026-11-06",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-02-shopping-for-clothes-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/tf-02-shopping-for-clothes-v2.thumbnail.png",
+   "vtt": "assets/video/tf-02-shopping-for-clothes-v2.vtt",
+   "uploaded": "2026-12-29",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -3636,7 +3636,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Object pronouns: le, la, l', les",
-    "body": "To avoid repeating a noun, replace it with le (masculine), la (feminine), l' (before a vowel) or les (plural) and put it before the verb: Je la prends (I'll take it). Vous l'avez en bleu ? (Do you have it in blue?). Je les cherche (I'm looking for them).",
+    "body": "To avoid repeating a noun, replace it with le (masculine), la (feminine), l' (before a vowel) or les (plural) and put it before the verb: Je la prends (I'll take it). Vous l'avez en bleu ? (Do you have it in blue?). With two verbs, it goes before the second: Je vais la prendre.",
     "examples": [
      {
       "fr": "Je la prends.",
