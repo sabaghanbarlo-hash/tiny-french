@@ -3880,11 +3880,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-001.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-001.thumbnail.png",
-   "vtt": "assets/video/cs-t1-001.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-001-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-001-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-001-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -4447,7 +4447,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Pronouns and verb forms",
-    "body": "In French, a subject pronoun usually comes before the verb. The verb form changes to match the subject, as with être in these examples.",
+    "body": "A subject pronoun comes before the verb, and the verb changes with it. Être: je suis, tu es, il / elle est, nous sommes, vous êtes, ils sont. Avoir: j'ai, tu as, il / elle a, nous avons, vous avez, ils ont.",
     "examples": [
      {
       "fr": "Je suis prête.",
@@ -4521,11 +4521,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-002.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-002.thumbnail.png",
-   "vtt": "assets/video/cs-t1-002.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-002-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-002-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-002-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -5156,7 +5156,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Making a sentence negative",
-    "body": "To make a French sentence negative, put ne before the verb and pas after it. In « je ne veux pas », ne comes before veux and pas comes after it.",
+    "body": "Put ne before the verb and pas after it: Je ne parle pas français. Before a vowel, ne becomes n' (Je n'ai pas faim). After a negative, du, de la, un and une usually become de: Je ne veux pas de pain.",
     "examples": [
      {
       "fr": "Je ne veux pas de pain.",
@@ -5230,11 +5230,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-003.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-003.thumbnail.png",
-   "vtt": "assets/video/cs-t1-003.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-003-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-003-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-003-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -5737,7 +5737,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Question words at the start",
-    "body": "French question words usually come at the beginning of a question. They can be followed by an inverted verb and subject, as in “Quand ouvre-t-elle ?”, or by a subject and verb in casual speech, as in “Pourquoi tu demandes ?”.",
+    "body": "Question words usually start the sentence: où (where), quand (when), comment (how), pourquoi (why). In casual speech keep normal order (Comment tu vas ?). More formally, swap verb and subject: Quand ouvre-t-elle ?",
     "examples": [
      {
       "fr": "Où est la boulangerie ?",
@@ -5811,11 +5811,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-004.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-004.thumbnail.png",
-   "vtt": "assets/video/cs-t1-004.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-004-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-004-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-004-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -6434,7 +6434,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Aller + infinitive",
-    "body": "Use the present tense of aller followed by an infinitive to express an intended or upcoming action (the near future). In the dialogue, vais dire means “am going to tell,” and on va faire means “we are going to do.”",
+    "body": "For the near future, use the present of aller + an infinitive: je vais, tu vas, il / on va, nous allons, vous allez, ils vont. Je vais dire = I am going to tell. In the negative, wrap aller: Je ne vais pas sortir.",
     "examples": [
      {
       "fr": "Je vais parler avec Adrien.",
@@ -6519,11 +6519,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-005.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-005.thumbnail.png",
-   "vtt": "assets/video/cs-t1-005.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-005-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-005-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-005-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -7074,7 +7074,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Un and une",
-    "body": "French nouns are masculine or feminine, and the word for “a” changes to match. Use un with masculine nouns and une with feminine nouns.",
+    "body": "Use un before a masculine noun and une before a feminine one: un homme, une femme, un livre, une maison. The plural of both is des. Learn every noun together with its article.",
     "examples": [
      {
       "fr": "un homme",
@@ -7159,11 +7159,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-006.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-006.thumbnail.png",
-   "vtt": "assets/video/cs-t1-006.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-006-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-006-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-006-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -7770,7 +7770,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "French noun articles",
-    "body": "French nouns often appear with an article, which shows their grammatical gender. Use le with masculine nouns and la with feminine nouns; learn the article together with each noun.",
+    "body": "Le goes with masculine nouns and la with feminine ones; both become l' before a vowel or silent h. With times of day, le means a habit: Le matin, je lis (In the mornings, I read).",
     "examples": [
      {
       "fr": "le matin",
@@ -7855,11 +7855,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-007.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-007.thumbnail.png",
-   "vtt": "assets/video/cs-t1-007.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-007-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-007-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-007-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -8478,7 +8478,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Adjective agreement",
-    "body": "French adjectives often change to agree with the gender of the noun they describe. Many add -e in the feminine, while vieux becomes vieille.",
+    "body": "Adjectives agree with their noun. Many add -e in the feminine (grand → grande); some change more (vieux → vieille). A few common ones such as grand, petit, beau and vieux go before the noun; most, including colours, go after.",
     "examples": [
      {
       "fr": "Le grand jardin est très beau.",
@@ -8563,11 +8563,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-008.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-008.thumbnail.png",
-   "vtt": "assets/video/cs-t1-008.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-008-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-008-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-008-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -9150,7 +9150,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Articles with nouns",
-    "body": "French nouns usually appear with an article. Articles agree with a noun's gender and number and show whether it is definite or indefinite. Le and la mean “the” with singular masculine and feminine nouns; un and une mean “a” or “an.”",
+    "body": "French nouns usually need an article. Definite (the): le, la, l', les. Indefinite (a, some): un, une, des. Use the indefinite for something new and the definite for something already known: un livre, then le livre.",
     "examples": [
      {
       "fr": "la maison",
@@ -9235,11 +9235,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-009.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-009.thumbnail.png",
-   "vtt": "assets/video/cs-t1-009.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-009-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-009-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-009-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -9684,7 +9684,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Numbers before nouns",
-    "body": "In French, a number usually comes before the noun it counts, as in dix marches (ten steps). When counting aloud, you can also say the numbers on their own.",
+    "body": "A number goes before the noun: trois marches, cinq vélos. One agrees in gender (un livre, une maison). Before a vowel, a silent final consonant links: deux‿amis, trois‿heures.",
     "examples": [
      {
       "fr": "Il y a trois marches.",
@@ -9769,11 +9769,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 15,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-010.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/cs-t1-010.thumbnail.png",
-   "vtt": "assets/video/cs-t1-010.vtt",
-   "uploaded": "2026-11-08",
-   "note": "Lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-010-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-t1-010-v2.thumbnail.png",
+   "vtt": "assets/video/cs-t1-010-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -10368,7 +10368,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Saying “never”",
-    "body": "In standard French, put ne before the verb and jamais after it to say “never.” In everyday speech, people sometimes leave out ne, but it is helpful to learn the full form.",
+    "body": "For “never”, put ne before the verb and jamais after it: Je ne viens jamais. Speech often drops ne, but learn the full form. Degree words go before adjectives: très (very), assez (quite), trop (too).",
     "examples": [
      {
       "fr": "Je ne viens jamais le dimanche.",
