@@ -21791,11 +21791,11 @@ export const courseLessons = [
   "level": "Elementary",
   "minutes": 9,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-a2-videos/videos/ub-01-arriving-in-a-new-city.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-a2-videos/videos/ub-01-arriving-in-a-new-city.thumbnail.png",
-   "vtt": "assets/video/ub-01-arriving-in-a-new-city.vtt",
-   "uploaded": "2026-11-11",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ub-01-arriving-in-a-new-city-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ub-01-arriving-in-a-new-city-v2.thumbnail.png",
+   "vtt": "assets/video/ub-01-arriving-in-a-new-city-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -21928,7 +21928,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Passé composé with être",
-    "body": "A small group of verbs of movement and change use être, not avoir, in the passé composé: aller, venir, arriver, partir, monter, descendre, entrer, sortir, rester, rentrer, naître, mourir. The past participle agrees with the subject like an adjective: je suis arrivé (man), je suis arrivée (woman), nous sommes partis, elles sont parties.",
+    "body": "A small group of verbs of movement and change use être, not avoir, in the passé composé: aller, venir, arriver, partir, monter, descendre, entrer, sortir, rester, rentrer, naître, mourir. The past participle agrees with the subject like an adjective: je suis arrivé (man), je suis arrivée (woman), nous sommes partis, elles sont parties. Monter, descendre, sortir, rentrer and passer use avoir instead when a direct object follows: je suis sortie, but j'ai sorti le chien.",
     "examples": [
      {
       "fr": "Marinette est arrivée à midi.",
@@ -22015,11 +22015,11 @@ export const courseLessons = [
   "level": "Elementary",
   "minutes": 9,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-a2-videos/videos/ub-02-how-long-have-you-lived-here.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-a2-videos/videos/ub-02-how-long-have-you-lived-here.thumbnail.png",
-   "vtt": "assets/video/ub-02-how-long-have-you-lived-here.vtt",
-   "uploaded": "2026-11-11",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ub-02-how-long-have-you-lived-here-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ub-02-how-long-have-you-lived-here-v2.thumbnail.png",
+   "vtt": "assets/video/ub-02-how-long-have-you-lived-here-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -23270,11 +23270,11 @@ export const courseLessons = [
   "level": "Intermediate",
   "minutes": 10,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-b1-videos/videos/uc-01-the-story-of-my-life.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-b1-videos/videos/uc-01-the-story-of-my-life.thumbnail.png",
-   "vtt": "assets/video/uc-01-the-story-of-my-life.vtt",
-   "uploaded": "2026-11-12",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/uc-01-the-story-of-my-life-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/uc-01-the-story-of-my-life-v2.thumbnail.png",
+   "vtt": "assets/video/uc-01-the-story-of-my-life-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -23494,11 +23494,11 @@ export const courseLessons = [
   "level": "Intermediate",
   "minutes": 10,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-b1-videos/videos/uc-02-what-had-happened.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-b1-videos/videos/uc-02-what-had-happened.thumbnail.png",
-   "vtt": "assets/video/uc-02-what-had-happened.vtt",
-   "uploaded": "2026-11-12",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/uc-02-what-had-happened-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/uc-02-what-had-happened-v2.thumbnail.png",
+   "vtt": "assets/video/uc-02-what-had-happened-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -24744,11 +24744,11 @@ export const courseLessons = [
   "level": "Upper-intermediate",
   "minutes": 11,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-b2-videos/videos/ud-01-living-abroad.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-b2-videos/videos/ud-01-living-abroad.thumbnail.png",
-   "vtt": "assets/video/ud-01-living-abroad.vtt",
-   "uploaded": "2026-11-17",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ud-01-living-abroad-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ud-01-living-abroad-v2.thumbnail.png",
+   "vtt": "assets/video/ud-01-living-abroad-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -24968,11 +24968,11 @@ export const courseLessons = [
   "level": "Upper-intermediate",
   "minutes": 11,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-b2-videos/videos/ud-02-stereotypes-and-identity.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-b2-videos/videos/ud-02-stereotypes-and-identity.thumbnail.png",
-   "vtt": "assets/video/ud-02-stereotypes-and-identity.vtt",
-   "uploaded": "2026-11-17",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ud-02-stereotypes-and-identity-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ud-02-stereotypes-and-identity-v2.thumbnail.png",
+   "vtt": "assets/video/ud-02-stereotypes-and-identity-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
