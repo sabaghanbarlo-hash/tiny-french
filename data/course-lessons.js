@@ -12793,11 +12793,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-001.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-001.thumbnail.png",
-   "vtt": "assets/video/cs-tc-001.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-001-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-001-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-001-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -13273,7 +13273,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Saying your name with « s'appeler »",
-    "body": "Use « Je m'appelle » to say your name. The verb changes to match the subject: « je m'appelle » means “my name is,” while « vous vous appelez » is the formal or plural form meaning “you are called” or, naturally, “your name is.”",
+    "body": "To give your name, say Je m'appelle… (literally “I call myself”). The verb matches the subject: je m'appelle, tu t'appelles, il / elle s'appelle, vous vous appelez. Notice the double l in the first three and the single l with vous.",
     "examples": [
      {
       "fr": "Je m'appelle Adrien.",
@@ -13347,11 +13347,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-002.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-002.thumbnail.png",
-   "vtt": "assets/video/cs-tc-002.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-002-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-002-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-002-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -13775,7 +13775,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Polite questions with vous",
-    "body": "Use vous plus a verb to address someone politely, even if you are speaking to just one person. For a simple yes-or-no question, you can keep the usual word order and raise your voice at the end.",
+    "body": "Use vous for one person you do not know well. For a yes-or-no question, keep the normal word order and let your voice rise: Vous habitez ici ? To offer help, learn the whole phrase Vous voulez que je vous aide ?",
     "examples": [
      {
       "fr": "Vous habitez ici ?",
@@ -13849,11 +13849,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-003.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-003.thumbnail.png",
-   "vtt": "assets/video/cs-tc-003.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-003-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-003-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-003-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -14237,7 +14237,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Offering with « Tu veux… ? »",
-    "body": "Use « Tu veux » followed by a noun to offer something informally. The verb vouloir changes to « veux » with « tu ».",
+    "body": "Offer something to a friend with Tu veux + noun: Tu veux un café ? Politely, say Vous voulez… ? Accept with Oui, je veux bien and refuse with Non, merci.",
     "examples": [
      {
       "fr": "Tu veux un café ?",
@@ -14311,11 +14311,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-004.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-004.thumbnail.png",
-   "vtt": "assets/video/cs-tc-004.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-004-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-004-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-004-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -14755,7 +14755,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Using venir de for origin",
-    "body": "Use venir de + a place to say where someone is from. The form used with a country depends on the country’s gender and its first sound: for example, de France, du Canada, and d’Italie.",
+    "body": "Use venir de to say where you are from. With a city, keep de (de Paris). With countries: de for feminine (de France), du for masculine (du Canada), d' before a vowel (d'Italie) and des for plural (des États-Unis). Ask: Tu viens d'où ?",
     "examples": [
      {
       "fr": "Je viens de France.",
@@ -14829,11 +14829,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-005.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-005.thumbnail.png",
-   "vtt": "assets/video/cs-tc-005.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-005-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-005-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-005-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -15273,7 +15273,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Speaking a language",
-    "body": "Use parler followed directly by the language name, without an article. For a question, you can keep the same word order and raise your voice at the end.",
+    "body": "Put the language straight after parler, with no article: Je parle français. Add un peu for “a little”. Language names take a small letter. To ask, keep the word order and raise your voice: Tu parles français ?",
     "examples": [
      {
       "fr": "Je parle français.",
@@ -15347,11 +15347,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-006.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-006.thumbnail.png",
-   "vtt": "assets/video/cs-tc-006.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-006-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-006-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-006-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -15843,7 +15843,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Using être to identify yourself",
-    "body": "The verb être means “to be.” Use je suis for “I am” and vous êtes for “you are” when speaking politely to one person.",
+    "body": "Être means “to be”: je suis, tu es, vous êtes. Describing words match the person (nouveau for a man, nouvelle for a woman). With a job, French drops “a”: Je suis étudiant.",
     "examples": [
      {
       "fr": "Je suis nouveau dans la classe.",
@@ -15917,11 +15917,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-007.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-007.thumbnail.png",
-   "vtt": "assets/video/cs-tc-007.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-007-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-007-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-007-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -16293,7 +16293,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "A conjugated verb plus an infinitive",
-    "body": "In French, a conjugated verb can be followed directly by an infinitive, with no word for “to.” In the dialogue, pouvoir and vouloir are followed by entrer.",
+    "body": "After a verb such as pouvoir (can) or vouloir (want), the next verb stays in the infinitive, with no word for “to”: Je peux entrer ? Vous voulez entrer ?",
     "examples": [
      {
       "fr": "Je peux entrer ?",
@@ -16367,11 +16367,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-008.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-008.thumbnail.png",
-   "vtt": "assets/video/cs-tc-008.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-008-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-008-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-008-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -16767,7 +16767,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Saying your name with « s'appeler »",
-    "body": "Use « je m'appelle » to say your name. The verb is reflexive, so « me » becomes « m' » before a vowel.",
+    "body": "S'appeler is a reflexive verb, so it carries a small pronoun that shortens before a vowel: je m'appelle, tu t'appelles, il / elle s'appelle. Hand the question back with Et toi ? or, politely, Et vous ?",
     "examples": [
      {
       "fr": "Je m'appelle Adrien.",
@@ -16841,11 +16841,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-009.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-009.thumbnail.png",
-   "vtt": "assets/video/cs-tc-009.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-009-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-009-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-009-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -17229,7 +17229,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "À + a time expression",
-    "body": "Use à before a time expression to say when you expect to meet again. In these farewells, bientôt means “soon” and demain means “tomorrow.”",
+    "body": "Say when you will meet again with à + a time: À bientôt (see you soon), À demain (see you tomorrow), À tout à l'heure (see you later today), À la semaine prochaine (see you next week).",
     "examples": [
      {
       "fr": "À bientôt, alors.",
@@ -17303,11 +17303,11 @@ export const courseLessons = [
   "level": "Beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-010.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-tc-a/videos/cs-tc-010.thumbnail.png",
-   "vtt": "assets/video/cs-tc-010.vtt",
-   "uploaded": "2026-11-10",
-   "note": "Conversation video (16:9) with French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-010-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/cs-tc-010-v2.thumbnail.png",
+   "vtt": "assets/video/cs-tc-010-v2.vtt",
+   "uploaded": "2026-12-31",
+   "note": "Animated lesson with Marinette and Adrien: the grammar explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -17815,7 +17815,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Tu veux + infinitive",
-    "body": "Use tu veux followed by an infinitive to ask someone if they want to do something. The verb after veux stays in its infinitive form.",
+    "body": "Use tu veux + infinitive to ask a friend if they want to do something: Tu veux parler ? The second verb does not change. French phone numbers are read in pairs: 06 12 30 is zéro six, douze, trente.",
     "examples": [
      {
       "fr": "Tu veux donner le numéro ?",
