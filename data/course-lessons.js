@@ -20229,11 +20229,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 7,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ua-01-my-name-is.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ua-01-my-name-is.thumbnail.png",
-   "vtt": "assets/video/ua-01-my-name-is.vtt",
-   "uploaded": "2026-11-09",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ua-01-my-name-is-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ua-01-my-name-is-v2.thumbnail.png",
+   "vtt": "assets/video/ua-01-my-name-is-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -20501,11 +20501,11 @@ export const courseLessons = [
   "level": "Absolute beginner",
   "minutes": 8,
   "video": {
-   "src": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ua-02-nationality-and-home.mp4",
-   "poster": "https://sabaghanbarlo-hash.github.io/tiny-french-youtube/videos/ua-02-nationality-and-home.thumbnail.png",
-   "vtt": "assets/video/ua-02-nationality-and-home.vtt",
-   "uploaded": "2026-11-09",
-   "note": "Long-format lesson video (16:9) with the story, vocabulary, grammar and a quiz. French and English subtitles."
+   "src": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ua-02-nationality-and-home-v2.mp4",
+   "poster": "https://sabaghanbarlo-hash.github.io/tiny-grammar-videos/videos/ua-02-nationality-and-home-v2.thumbnail.png",
+   "vtt": "assets/video/ua-02-nationality-and-home-v2.vtt",
+   "uploaded": "2026-12-30",
+   "note": "Animated lesson with Marinette and Adrien: the rules explained in English, the conversation and a quiz."
   },
   "instagram": "",
   "art": {
@@ -20651,7 +20651,7 @@ export const courseLessons = [
   "grammar": [
    {
     "title": "Nationality: masculine and feminine",
-    "body": "Most nationalities add -e for a woman: français → française, espagnol → espagnole. Words ending in -ien add -ne (italien → italienne) and words ending in -ais add -e (japonais → japonaise). Nationalities are written with a small letter.",
+    "body": "For a woman, most nationalities add -e, and a silent final consonant is then pronounced: français → française, japonais → japonaise. Some change nothing in sound (espagnol → espagnole), and -ien becomes -ienne (italien → italienne). Nationalities take a small letter.",
     "examples": [
      {
       "fr": "Il est français.",
